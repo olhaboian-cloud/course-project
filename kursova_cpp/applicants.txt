@@ -1,0 +1,29 @@
+UNIVERSITY APPLICANTS DATABASE
+
+Type: B
+Full Name: Boian Olha
+Phone: +380688245377
+Email: olya@gmail.com
+Specialty: IPZ
+Score: 198.2
+Status: Admitted
+Extra: School3
+-----------------------------------
+Type: B
+Full Name: Kurulenko Sergiy
+Phone: +380672384639
+Email: sergio@gmail.com
+Specialty: IPZ
+Score: 154.3
+Status: Admitted
+Extra: School5
+-----------------------------------
+Type: B
+Full Name: Kravchenko Oleg
+Phone: +380984638563
+Email: oleg@gmail.com
+Specialty: IPZ
+Score: 176.3
+Status: Admitted
+Extra: School3
+-----------------------------------

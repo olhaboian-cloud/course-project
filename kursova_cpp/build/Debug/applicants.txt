@@ -1,0 +1,11 @@
+UNIVERSITY APPLICANTS DATABASE
+
+Type: B
+Full Name: Hutsal Timur
+Phone: +380964598375
+Email: timur@gmail.com
+Specialty: CS
+Score: 165.4
+Status: Admitted
+Extra: Liceum7
+-----------------------------------
